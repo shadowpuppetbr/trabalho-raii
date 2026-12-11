@@ -1,0 +1,7 @@
+build/
+__pycache__/
+*.pyc
+.DS_Store
+/relatorio/dados
+/relatorio/venv
+/relatorio/*.py

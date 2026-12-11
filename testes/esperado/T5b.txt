@@ -1,0 +1,8 @@
+[OK]   testes/valido_1.txt | linhas=3 | palavras=15 | caracteres=109
+[ERRO] testes/inexistente.txt | falha ao abrir o arquivo
+[OK]   testes/valido_2.txt | linhas=5 | palavras=6 | caracteres=50
+[ERRO] testes/utf8_invalido.txt | falha de leitura
+[OK]   testes/valido_3.txt | linhas=1 | palavras=8 | caracteres=44
+------------------------------------------------------------
+Arquivos processados com sucesso: 3 de 5
+TOTAL | linhas=9 | palavras=29 | caracteres=203

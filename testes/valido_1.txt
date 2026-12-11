@@ -1,0 +1,3 @@
+Linguagens de programação
+gerenciam recursos de formas diferentes.
+RAII em C++ e try-with-resources em Java!

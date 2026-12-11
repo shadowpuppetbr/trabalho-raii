@@ -1,0 +1,6 @@
+[OK]   testes/valido_1.txt | linhas=3 | palavras=15 | caracteres=109
+[ERRO] testes/com_erro.txt | marcador #ERRO# na linha 3; processamento interrompido
+[OK]   testes/valido_2.txt | linhas=5 | palavras=6 | caracteres=50
+------------------------------------------------------------
+Arquivos processados com sucesso: 2 de 3
+TOTAL | linhas=8 | palavras=21 | caracteres=159

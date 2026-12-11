@@ -1,0 +1,4 @@
+[OK]   testes/valido_1.txt | linhas=3 | palavras=15 | caracteres=109
+------------------------------------------------------------
+Arquivos processados com sucesso: 1 de 1
+TOTAL | linhas=3 | palavras=15 | caracteres=109

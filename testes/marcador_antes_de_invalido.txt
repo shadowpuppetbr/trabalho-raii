@@ -1,0 +1,4 @@
+linha ok
+#ERRO#
+linha com bytes invalidos: ÿþý
+fim

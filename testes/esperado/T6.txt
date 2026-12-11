@@ -1,0 +1,4 @@
+[OK]   testes/vazio.txt | linhas=0 | palavras=0 | caracteres=0
+------------------------------------------------------------
+Arquivos processados com sucesso: 1 de 1
+TOTAL | linhas=0 | palavras=0 | caracteres=0

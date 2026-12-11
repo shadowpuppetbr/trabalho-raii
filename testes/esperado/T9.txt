@@ -1,0 +1,5 @@
+[OK]   testes/unicode_crlf.txt | linhas=2 | palavras=5 | caracteres=24
+[OK]   testes/sem_newline_final.txt | linhas=3 | palavras=7 | caracteres=46
+------------------------------------------------------------
+Arquivos processados com sucesso: 2 de 2
+TOTAL | linhas=5 | palavras=12 | caracteres=70

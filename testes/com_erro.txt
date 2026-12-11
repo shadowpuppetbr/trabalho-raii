@@ -1,0 +1,5 @@
+primeira linha ok
+segunda linha ok
+terceira linha com #ERRO# no meio
+quarta linha nunca deve ser processada
+quinta linha
